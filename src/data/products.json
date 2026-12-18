@@ -1,0 +1,321 @@
+[
+  {
+    "slug": "live-plants",
+    "title": "Live Plants",
+    "iconName": "Flower2",
+    "image": "/images/product-live-plants.jpg",
+    "shortDescription": "Healthy indoor, outdoor, flowering, ornamental, and shade-loving plants nurtured for homes and landscapes.",
+    "introduction": "UNIGROW supplies healthy, nursery-acclimatized live plants suited for Tamil Nadu homes, balconies, courtyards, and expansive commercial landscapes. From air-purifying indoor foliage to vibrant outdoor flowering varieties and avenue palms, our collection supports gardens of every scale.",
+    "benefits": [
+      "Nursery-acclimatized plants adapted to regional light and humidity",
+      "Wide selection spanning indoor foliage, outdoor shrubs, creepers, and palms",
+      "Paired guidance on pot sizing, sunlight placement, and organic nutrition",
+      "Available for individual home gardeners as well as bulk landscape orders"
+    ],
+    "confirmedVariants": [
+      { "name": "Indoor Foliage Plants", "summary": "Low-to-medium light houseplants ideal for living rooms, desks, and lobbies." },
+      { "name": "Outdoor Flowering & Ornamental Shrubs", "summary": "Sun-loving perennials, border shrubs, and fragrant garden varieties." },
+      { "name": "Landscape Palms & Specimen Trees", "summary": "Ornamental palms and avenue plants suited for villa and campus projects." },
+      { "name": "Hanging & Balcony Plants", "summary": "Trailing foliage and compact flowering plants for railings and vertical corners." }
+    ],
+    "variantsNote": "Availability of specific plant species varies seasonally. Contact our Coimbatore or Dharmapuri teams to confirm current stock.",
+    "applications": [
+      "Indoor living spaces, reception desks, and office interiors",
+      "Residential lawns, flower beds, and boundary hedges",
+      "Balconies, terrace gardens, and landscape development contracts"
+    ],
+    "usageGuidance": [
+      "Match plant placement to natural sunlight hours (full sun, partial shade, or indirect indoor light).",
+      "Use well-draining potting media enriched with cocopeat and organic manure when repotting.",
+      "Water only when the top soil layer begins to dry, avoiding stagnant saucer water."
+    ],
+    "relatedProductSlugs": ["designer-pots-and-planters", "organic-manures-and-fertilizers", "cocopeat"],
+    "seo": {
+      "title": "Live Plants in Coimbatore & Dharmapuri | UNIGROW Garden Shop",
+      "description": "Explore healthy indoor and outdoor live plants, flowering ornamentals, and landscape palms at UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["live plants Coimbatore", "indoor outdoor plants Tamil Nadu", "garden products UNIGROW"]
+    }
+  },
+  {
+    "slug": "plant-gifts",
+    "title": "Plant Gifts",
+    "iconName": "Gift",
+    "image": "/images/product-plant-gifts.jpg",
+    "shortDescription": "Thoughtful, eco-friendly live plant gifts curated for housewarmings, corporate events, and special celebrations.",
+    "introduction": "Replace short-lived cut bouquets with living greenery that grows alongside memories. UNIGROW curates ready-to-gift live plants paired with tasteful planters for corporate events, weddings, festivals, and personal milestones.",
+    "benefits": [
+      "Long-lasting, environmentally responsible gifting alternative",
+      "Easy-care indoor plant selections suitable for desks and homes",
+      "Customizable quantities for corporate gifting and return gifts",
+      "Simple care guidance included for recipients"
+    ],
+    "confirmedVariants": [
+      { "name": "Individual Tabletop Plant Gifts", "summary": "Compact ornamental plants paired with decorative pots for personal gifting." },
+      { "name": "Corporate & Event Gifting Packs", "summary": "Curated bulk plant gift sets for conferences, client appreciation, and celebrations." }
+    ],
+    "variantsNote": "Custom gift combinations and bulk timelines are arranged directly with our team upon enquiry.",
+    "applications": [
+      "Corporate onboarding, conferences, and festive gifting",
+      "Housewarmings, weddings, and eco-conscious event return gifts",
+      "Home office desk accents and personal celebrations"
+    ],
+    "usageGuidance": [
+      "Place indoor gift plants near bright, indirect window light.",
+      "Mist lightly or water moderately based on indoor airflow and pot drainage.",
+      "Refresh topsoil every few months with mild organic vermicompost or bio-nutrient."
+    ],
+    "relatedProductSlugs": ["live-plants", "designer-pots-and-planters", "organic-manures-and-fertilizers"],
+    "seo": {
+      "title": "Eco-Friendly Plant Gifts | UNIGROW Garden Shop",
+      "description": "Curated live plant gifts for corporate events, celebrations, and home gifting from UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["plant gifts Coimbatore", "corporate plant gifting Tamil Nadu", "eco friendly return gifts"]
+    }
+  },
+  {
+    "slug": "designer-pots-and-planters",
+    "title": "Designer Pots and Planters",
+    "iconName": "Package",
+    "image": "/images/product-designer-pots.jpg",
+    "shortDescription": "Aesthetic indoor and outdoor pots, hanging planters, and architectural containers to elevate any green space.",
+    "introduction": "The right planter frames a plant like a piece of architecture. UNIGROW offers designer pots, hanging planters, and durable outdoor containers chosen to complement modern residences, balconies, lobbies, and landscaped terraces.",
+    "benefits": [
+      "Enhances indoor decor and outdoor landscape geometry",
+      "Options suited for tabletops, balconies, courtyards, and entryways",
+      "Supports healthy root aeration and controlled drainage",
+      "Pairs seamlessly with our potting mixes and live plants"
+    ],
+    "confirmedVariants": [
+      { "name": "Indoor Decorative Planters", "summary": "Refined planters suited for living spaces, foyers, and office desks." },
+      { "name": "Outdoor Landscape Pots", "summary": "Weather-resilient containers for patios, driveways, and garden pathways." },
+      { "name": "Hanging Pots", "summary": "Lightweight suspended planters ideal for balconies, pergolas, and vertical greenery." }
+    ],
+    "variantsNote": "Specific colors, finishes, and dimensions depend on current showroom collection; enquire with our team for bulk or project matching.",
+    "applications": [
+      "Home living areas, balconies, and foyer corners",
+      "Patio seating perimeters and terrace gardens",
+      "Commercial lobbies, cafes, and landscaped walkways"
+    ],
+    "usageGuidance": [
+      "Ensure adequate drainage holes or use a breathable inner nursery pot with a catch tray indoors.",
+      "Add a lightweight drainage layer or perlite-enriched potting mix to prevent root waterlogging.",
+      "Choose container volume proportional to mature root growth."
+    ],
+    "relatedProductSlugs": ["live-plants", "plant-gifts", "grow-bags"],
+    "seo": {
+      "title": "Designer Pots and Planters | UNIGROW Garden Shop",
+      "description": "Shop decorative indoor planters, hanging pots, and durable outdoor landscape containers at UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["designer pots Coimbatore", "garden planters Tamil Nadu", "hanging pots"]
+    }
+  },
+  {
+    "slug": "organic-manures-and-fertilizers",
+    "title": "Organic Manures & Fertilizers",
+    "iconName": "Leaf",
+    "image": "/images/product-organic-manures.jpg",
+    "shortDescription": "Natural soil enhancers and organic nutrients including neem cake powder, cow dung manure, bone meal, seaweed extract, perlite, potting mix, biochar, and sphagnum moss.",
+    "introduction": "Healthy plants begin with living, nutrient-rich soil. Drawing on our agricultural heritage established in 2013, UNIGROW supplies authentic organic manures, natural soil conditioners, and balanced potting substrates for home gardens, nurseries, and farms.",
+    "benefits": [
+      "Improves soil structure, water retention, and beneficial microbial activity",
+      "Provides gentle, sustained macro- and micro-nutrient release",
+      "Safe for edible kitchen gardens, ornamentals, and residential lawns",
+      "Available in gardener-friendly packs as well as bulk agricultural supply"
+    ],
+    "confirmedVariants": [
+      { "name": "Neem Cake Powder", "summary": "Natural organic manure that nourishes soil while supporting root-zone protection." },
+      { "name": "Bone Meal", "summary": "Slow-release organic phosphorus and calcium source supporting flowering and root strength." },
+      { "name": "Seaweed Extract", "summary": "Natural marine-derived growth stimulant rich in trace minerals for vigorous foliage and blooms." },
+      { "name": "Cow Dung Manure", "summary": "Well-decomposed farmyard manure to enrich garden beds, lawns, and potting soils." },
+      { "name": "Perlite", "summary": "Lightweight volcanic mineral amendment that boosts drainage and root aeration in potting blends." },
+      { "name": "Potting Mix", "summary": "Ready-to-use balanced growing medium formulated for containers and terrace planters." },
+      { "name": "Biochar", "summary": "Carbon-rich porous soil amendment that retains moisture and nutrients while supporting soil microbes." },
+      { "name": "Sphagnum Moss", "summary": "Moisture-retentive natural moss used for propagation, orchids, hanging baskets, and air-layering." }
+    ],
+    "applications": [
+      "Home vegetable gardens, fruit trees, and terrace containers",
+      "Ornamental flower beds, lawns, and newly planted landscapes",
+      "Nursery propagation and commercial horticultural cultivation"
+    ],
+    "usageGuidance": [
+      "Blend cow dung manure or potting mix thoroughly before planting beds or containers.",
+      "Apply neem cake powder or bone meal around root zones at recommended seasonal intervals.",
+      "Use perlite and biochar to lighten heavy clay soils and improve root oxygenation."
+    ],
+    "relatedProductSlugs": ["bio-fertilizers", "cocopeat", "grow-bags"],
+    "seo": {
+      "title": "Organic Manures & Fertilizers Suppliers | UNIGROW",
+      "description": "Neem cake powder, cow dung manure, bone meal, seaweed extract, perlite, potting mix, biochar, and sphagnum moss from UNIGROW.",
+      "keywords": ["Organic manure suppliers", "organic fertilizers Coimbatore", "neem cake powder", "cow dung manure Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "bio-fertilizers",
+    "title": "Bio-fertilizers",
+    "iconName": "FlaskConical",
+    "image": "/images/product-biofertilizers.jpg",
+    "shortDescription": "Beneficial microbial solutions including Pseudomonas fluorescens, Phosphobacteria, and Trichoderma viride for resilient plant and soil health.",
+    "introduction": "Biological soil management helps plants access locked nutrients naturally while building stronger root resilience. UNIGROW offers proven beneficial microbial formulations suitable for home gardens, landscape lawns, nurseries, and agricultural cultivation.",
+    "benefits": [
+      "Supports natural nutrient solubilization and root-zone vitality",
+      "Encourages sustainable, chemical-light horticultural practices",
+      "Integrates seamlessly with cow dung manure, vermicompost, and cocopeat",
+      "Helps establish stronger seedlings and resilient ornamental beds"
+    ],
+    "confirmedVariants": [
+      { "name": "Pseudomonas fluorescens", "summary": "Beneficial rhizosphere bacterium widely used to support plant vigor and root health." },
+      { "name": "Phosphobacteria", "summary": "Phosphate-solubilizing bacteria that convert bound soil phosphorus into plant-available forms." },
+      { "name": "Trichoderma viride", "summary": "Beneficial bio-fungal strain used in soil enrichment and composting to support healthy root systems." }
+    ],
+    "applications": [
+      "Compost and farmyard manure enrichment before bed preparation",
+      "Root drenching and soil application in vegetable and ornamental gardens",
+      "Nursery media conditioning and landscape planting pits"
+    ],
+    "usageGuidance": [
+      "Mix microbial bio-fertilizers with well-decomposed organic manure or cocopeat in shaded conditions.",
+      "Apply to moist soil during early morning or late evening hours away from harsh midday sun.",
+      "Avoid combining directly with harsh synthetic fungicides so beneficial microbes remain active."
+    ],
+    "relatedProductSlugs": ["organic-manures-and-fertilizers", "cocopeat", "live-plants"],
+    "seo": {
+      "title": "Bio-Fertilizer Suppliers | Pseudomonas, Phosphobacteria, Trichoderma | UNIGROW",
+      "description": "Quality bio-fertilizers including Pseudomonas fluorescens, Phosphobacteria, and Trichoderma viride from UNIGROW.",
+      "keywords": ["Bio-fertilizer suppliers", "Pseudomonas fluorescens", "Phosphobacteria", "Trichoderma viride Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "cocopeat",
+    "title": "Cocopeat",
+    "iconName": "Layers",
+    "image": "/images/product-cocopeat.jpg",
+    "shortDescription": "Eco-friendly coconut coir growing medium that enhances moisture retention, root aeration, and lightweight terrace gardening.",
+    "introduction": "Derived from natural coconut husk fibers, cocopeat is a cornerstone of modern sustainable gardening and nursery propagation. UNIGROW supplies quality cocopeat tailored for home gardeners, terrace cultivators, nurseries, and commercial growers.",
+    "benefits": [
+      "Lightweight medium ideal for rooftop and balcony containers",
+      "Holds moisture evenly while maintaining essential air pockets around roots",
+      "Clean, renewable alternative to heavy conventional topsoil",
+      "Supports faster seed germination and strong root development"
+    ],
+    "confirmedVariants": [
+      { "name": "Cocopeat Blocks & Loose Substrate", "summary": "Expandable compressed coir blocks and conditioned cocopeat media for pots, seed trays, and garden beds." }
+    ],
+    "variantsNote": "Available for individual home gardeners as well as bulk nursery or export-grade enquiries via our associated export division.",
+    "applications": [
+      "Terrace vegetable grow bags and urban container gardening",
+      "Seedling trays, nursery propagation, and potting soil blends",
+      "Moisture retention amendment in sandy or fast-drying landscape beds"
+    ],
+    "usageGuidance": [
+      "Hydrate compressed cocopeat blocks thoroughly with clean water until fully expanded and fluffy.",
+      "Blend cocopeat with organic compost, cow dung manure, or perlite for balanced nutrition and drainage.",
+      "Pair with organic nutrients since pure coir pith is primarily a structural growing medium."
+    ],
+    "relatedProductSlugs": ["grow-bags", "organic-manures-and-fertilizers", "bio-fertilizers"],
+    "seo": {
+      "title": "Cocopeat Suppliers in Coimbatore & Tamil Nadu | UNIGROW",
+      "description": "High-quality eco-friendly cocopeat blocks and growing media for terrace gardens, nurseries, and landscaping from UNIGROW.",
+      "keywords": ["Cocopeat suppliers", "cocopeat blocks Coimbatore", "terrace garden potting medium"]
+    }
+  },
+  {
+    "slug": "grow-bags",
+    "title": "Grow Bags",
+    "iconName": "ShoppingBag",
+    "image": "/images/product-grow-bags.jpg",
+    "shortDescription": "Durable, space-efficient grow bags built for thriving terrace gardens, kitchen vegetables, and urban cultivation.",
+    "introduction": "Grow bags make home vegetable and flower cultivation accessible even without open ground soil. UNIGROW offers durable garden grow bags designed to handle outdoor sunlight, root expansion, and rooftop terrace layouts cleanly.",
+    "benefits": [
+      "Lightweight and easy to arrange across terraces, balconies, and courtyards",
+      "Promotes healthier root aeration compared to rigid, poorly drained containers",
+      "Ideal depth options for leafy greens, fruiting vegetables, and dwarf shrubs",
+      "Simple to fold, store, and relocate between growing seasons"
+    ],
+    "confirmedVariants": [
+      { "name": "Terrace & Vegetable Grow Bags", "summary": "Durable outdoor grow bags suitable for greens, tomatoes, chilies, brinjal, and flowering plants." }
+    ],
+    "variantsNote": "Enquire with our Coimbatore or Dharmapuri team for available dimensions and bulk terrace-kit quantities.",
+    "applications": [
+      "Home rooftop kitchen and organic vegetable gardens",
+      "Balcony herb planters and compact urban backyards",
+      "Nursery sapling raising and seasonal flower cultivation"
+    ],
+    "usageGuidance": [
+      "Fill grow bags with a lightweight mixture of cocopeat, organic compost/cow dung manure, and perlite.",
+      "Place grow bags on terrace stands or bricks to encourage clean airflow and prevent surface dampness.",
+      "Top up organic manure periodically as heavy-feeding vegetables mature."
+    ],
+    "relatedProductSlugs": ["cocopeat", "organic-manures-and-fertilizers", "garden-tools"],
+    "seo": {
+      "title": "Terrace Garden Grow Bags | UNIGROW Garden Shop",
+      "description": "Durable terrace and vegetable garden grow bags for urban home gardening from UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["grow bags Coimbatore", "terrace garden grow bags", "kitchen garden bags Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "garden-tools",
+    "title": "Garden Tools",
+    "iconName": "Wrench",
+    "image": "/images/product-garden-tools.jpg",
+    "shortDescription": "Reliable hand tools, pruners, trowels, and watering accessories for effortless planting and garden upkeep.",
+    "introduction": "Dependable tools turn routine plant care into an enjoyable daily ritual. UNIGROW provides practical gardening tools suited for home enthusiasts, terrace gardeners, and landscape maintenance personnel.",
+    "benefits": [
+      "Ergonomic hand tools for digging, transplanting, and soil aeration",
+      "Clean-cutting pruners that minimize stem bruising during trimming",
+      "Durable construction suitable for regular home and nursery use",
+      "Essential accessories to support watering and bed maintenance"
+    ],
+    "confirmedVariants": [
+      { "name": "Hand Trowels, Cultivators & Pruners", "summary": "Core hand tools and watering essentials for container, bed, and hedge care." }
+    ],
+    "variantsNote": "Visit our garden shop or contact us to check the current range of hand tools and maintenance accessories.",
+    "applications": [
+      "Daily home gardening, repotting, and soil loosening",
+      "Hedge shaping, deadheading flowers, and light shrub pruning",
+      "Terrace garden maintenance and nursery preparation"
+    ],
+    "usageGuidance": [
+      "Wipe soil and sap off pruning blades after each session to keep cuts clean and prevent rust.",
+      "Sanitize shears when moving between diseased and healthy plants.",
+      "Store tools in a dry covered space away from standing moisture."
+    ],
+    "relatedProductSlugs": ["grow-bags", "live-plants", "greenhouse-materials"],
+    "seo": {
+      "title": "Garden Tools & Accessories | UNIGROW Garden Shop",
+      "description": "Practical hand tools, pruners, trowels, and gardening accessories at UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["garden tools Coimbatore", "gardening equipment Tamil Nadu", "pruning shears"]
+    }
+  },
+  {
+    "slug": "greenhouse-materials",
+    "title": "Greenhouse Materials",
+    "iconName": "Warehouse",
+    "image": "/images/product-greenhouse.jpg",
+    "shortDescription": "Essential protected-cultivation supplies including shade nets and greenhouse materials for nurseries and commercial growers.",
+    "introduction": "Protected cultivation shields delicate saplings, high-value ornamentals, and commercial crops from intense tropical heat, heavy rain, and pests. UNIGROW supplies greenhouse and shade-net materials tailored for home hobbyists, nurseries, and horticultural projects.",
+    "benefits": [
+      "Moderates intense sunlight and temperature stress on sensitive plants",
+      "Supports controlled nursery propagation and higher sapling survival",
+      "Suitable for terrace shade structures as well as commercial polyhouses",
+      "Backed by UNIGROW's practical horticultural and irrigation knowledge"
+    ],
+    "confirmedVariants": [
+      { "name": "Shade Nets & Greenhouse Supplies", "summary": "Protective shading and nursery cultivation materials for residential and agricultural setups." }
+    ],
+    "variantsNote": "Share your structure dimensions and crop or plant type with our team for customized supply recommendations.",
+    "applications": [
+      "Commercial plant nurseries and sapling hardening zones",
+      "Rooftop terrace shade covers for delicate ornamentals and greens",
+      "Polyhouse and protected horticultural cultivation projects"
+    ],
+    "usageGuidance": [
+      "Select appropriate shade percentage based on whether crops require filtered light or higher sun exposure.",
+      "Ensure sturdy perimeter anchoring and tensioning against seasonal winds.",
+      "Combine shade-net setups with drip or misting irrigation for uniform microclimate control."
+    ],
+    "relatedProductSlugs": ["cocopeat", "bio-fertilizers", "garden-tools"],
+    "seo": {
+      "title": "Greenhouse Materials & Shade Nets | UNIGROW",
+      "description": "Greenhouse materials and shade nets for nurseries, terrace gardens, and horticultural projects from UNIGROW.",
+      "keywords": ["greenhouse materials Coimbatore", "shade nets Tamil Nadu", "horticultural supplies"]
+    }
+  }
+]

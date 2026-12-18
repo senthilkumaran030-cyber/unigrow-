@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "residential-villa-garden-template",
+    "title": "Residential Villa Lawn & Pergola Garden",
+    "category": "Residential",
+    "location": "Coimbatore Region, Tamil Nadu",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/hero-garden.jpg",
+    "galleryImages": [
+      { "src": "/images/hero-garden.jpg", "caption": "Illustrative layout concept: lawn, stone walkway, and shaded outdoor seating." },
+      { "src": "/images/service-landscape-design.jpg", "caption": "Illustrative planting border and courtyard path alignment." },
+      { "src": "/images/service-irrigation.jpg", "caption": "Illustrative morning lawn sprinkler coverage." }
+    ],
+    "summary": "A reference case-study structure showcasing UNIGROW's integrated residential landscape design, natural lawn establishment, stone walkways, and automated irrigation approach.",
+    "description": [
+      "This portfolio template demonstrates how UNIGROW plans and executes full residential villa gardens—balancing open manicured lawn areas with natural stone stepping pathways, flowering perimeter beds, and outdoor pergola seating.",
+      "Genuine completed UNIGROW project photographs and site-specific details can be populated directly into src/data/projects.json without altering page layout or source code."
+    ],
+    "scopeOfWork": [
+      "Site grading and organic soil conditioning with cow dung manure and cocopeat",
+      "Natural lawn turf planning and perimeter ornamental planting layout",
+      "Stepping-stone garden walkway and outdoor seating zone integration",
+      "Pop-up sprinkler and drip irrigation line setup"
+    ],
+    "relatedServiceSlugs": ["landscape-design-services", "irrigation-system-setup", "gardening-services"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Before Execution (Editable Slot)",
+      "afterLabel": "After Landscaping (Editable Slot)",
+      "beforeSummary": "Upload genuine site preparation photographs before soil grading and planting.",
+      "afterSummary": "Upload genuine post-installation photographs once verified project assets are added."
+    },
+    "seo": {
+      "title": "Residential Villa Garden Case Study Template | UNIGROW Projects",
+      "description": "Explore UNIGROW's residential landscaping scope covering lawn planning, stone pathways, ornamental planting, and irrigation."
+    }
+  },
+  {
+    "slug": "courtyard-sanctuary-template",
+    "title": "Courtyard Landscaping & Rockery Accent",
+    "category": "Gardening",
+    "location": "Vadavalli / Coimbatore Belt, Tamil Nadu",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/project-courtyard.jpg",
+    "galleryImages": [
+      { "src": "/images/project-courtyard.jpg", "caption": "Illustrative courtyard garden concept with tropical palms and deck seating." },
+      { "src": "/images/service-gardening.jpg", "caption": "Illustrative layered ornamental border beds." }
+    ],
+    "summary": "Showcases courtyard space optimization combining layered foliage, topiary accents, rock garden textures, and low-glare evening landscape ambience.",
+    "description": [
+      "Courtyard spaces inside modern Indian homes benefit from thoughtful plant layering that cools the surrounding rooms while creating a peaceful visual anchor.",
+      "This case-study structure is prepared for UNIGROW's genuine courtyard photographs, illustrating our typical scope across container placement, soil drainage, and hardy tropical foliage."
+    ],
+    "scopeOfWork": [
+      "Courtyard drainage base preparation and lightweight planting beds",
+      "Selection of humidity-tolerant palms, ferns, and flowering perennials",
+      "Natural boulder rock garden accents and decorative planter styling",
+      "Root-zone drip irrigation for minimal floor splash"
+    ],
+    "relatedServiceSlugs": ["landscape-design-services", "gardening-services", "design-services"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Before Courtyard Development",
+      "afterLabel": "Completed Courtyard Space",
+      "beforeSummary": "Placeholder for verified pre-installation courtyard photograph.",
+      "afterSummary": "Placeholder for verified completed courtyard photograph."
+    },
+    "seo": {
+      "title": "Courtyard Landscaping Portfolio Template | UNIGROW",
+      "description": "Illustrative courtyard landscaping scope by UNIGROW Garden Shop & Landscapes featuring layered foliage, rock accents, and drip watering."
+    }
+  },
+  {
+    "slug": "courtyard-water-feature-template",
+    "title": "Natural Stone Waterfall & Lotus Pond Feature",
+    "category": "Fountains",
+    "location": "Tamil Nadu Residential & Commercial Properties",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/service-fountain.jpg",
+    "galleryImages": [
+      { "src": "/images/service-fountain.jpg", "caption": "Illustrative tiered stone waterfall and lotus pond installation." },
+      { "src": "/images/service-landscape-design.jpg", "caption": "Illustrative surrounding rockery and lush border vegetation." }
+    ],
+    "summary": "Illustrates custom recirculating stone fountain and aquatic pond construction integrated seamlessly with lush garden beds.",
+    "description": [
+      "Water features require dependable waterproofing, balanced pump circulation, and thoughtful stone placement so the installation looks natural even when calm.",
+      "Replace this template's imagery with verified UNIGROW fountain photography to showcase completed indoor and outdoor water installations."
+    ],
+    "scopeOfWork": [
+      "Basin excavation, multi-coat waterproofing, and concealed plumbing lines",
+      "Natural stone waterfall tier arrangement and splash-control grading",
+      "Recirculating pump and accessible filtration chamber installation",
+      "Aquatic lotus/lily planting and perimeter moisture-loving ferns"
+    ],
+    "relatedServiceSlugs": ["fountain-installations", "landscape-design-services"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Before Water Feature Build",
+      "afterLabel": "Completed Fountain & Pond",
+      "beforeSummary": "Placeholder for genuine pre-construction site photograph.",
+      "afterSummary": "Placeholder for genuine running fountain and pond photograph."
+    },
+    "seo": {
+      "title": "Garden Fountain & Lotus Pond Case Study Template | UNIGROW",
+      "description": "Reference scope for UNIGROW fountain installations, artificial waterfalls, fish ponds, and lotus pond landscapes."
+    }
+  },
+  {
+    "slug": "automated-drip-sprinkler-template",
+    "title": "Water-Efficient Drip & Sprinkler Network",
+    "category": "Irrigation",
+    "location": "Coimbatore & Dharmapuri Service Regions",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/service-irrigation.jpg",
+    "galleryImages": [
+      { "src": "/images/service-irrigation.jpg", "caption": "Illustrative lawn pop-up sprinkler operation." },
+      { "src": "/images/product-grow-bags.jpg", "caption": "Illustrative terrace container zone suited for micro-drip lines." }
+    ],
+    "summary": "Demonstrates zoned lawn sprinkler coverage paired with root-zone drip irrigation for hedges, trees, and container gardens.",
+    "description": [
+      "Separating open grass lawns from shrub borders and terrace grow bags into independent hydro-zones ensures every plant receives accurate moisture without over-watering.",
+      "This case-study structure documents UNIGROW's irrigation setup methodology and can be updated with site-specific project photos."
+    ],
+    "scopeOfWork": [
+      "Water pressure assessment and zone-wise hydraulic mapping",
+      "Pop-up sprinkler network for uniform lawn turf irrigation",
+      "Root-zone drip emitters for hedges, shrubs, and ornamental trees",
+      "Filtration unit and programmable watering schedule calibration"
+    ],
+    "relatedServiceSlugs": ["irrigation-system-setup", "garden-maintenance-services"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Before Irrigation Trenching",
+      "afterLabel": "Active Zoned Irrigation",
+      "beforeSummary": "Placeholder for site layout before piping installation.",
+      "afterSummary": "Placeholder for tested sprinkler and drip irrigation operation."
+    },
+    "seo": {
+      "title": "Drip & Sprinkler Irrigation Case Study Template | UNIGROW",
+      "description": "Overview of UNIGROW's water-efficient drip and lawn sprinkler irrigation installation scope."
+    }
+  },
+  {
+    "slug": "commercial-campus-lawn-template",
+    "title": "Commercial Campus Greenery & AMC Program",
+    "category": "Commercial",
+    "location": "Tamil Nadu Institutional & Commercial Sites",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/service-maintenance.jpg",
+    "galleryImages": [
+      { "src": "/images/service-maintenance.jpg", "caption": "Illustrative manicured commercial hedge and lawn upkeep." },
+      { "src": "/images/service-landscape-design.jpg", "caption": "Illustrative entrance avenue and shrub border layout." }
+    ],
+    "summary": "Highlights ongoing Annual Maintenance Contract (AMC) workflows covering lawn mowing, hedge shaping, organic fertilization, and seasonal inspections.",
+    "description": [
+      "Commercial campuses, corporate facilities, and institutions require clean, welcoming green grounds throughout every season without operational disruption.",
+      "This portfolio template outlines UNIGROW's commercial landscape development and AMC care program, ready for verified client site photos."
+    ],
+    "scopeOfWork": [
+      "Scheduled turf mowing, edging, and canopy pruning",
+      "Organic manure, neem cake, and bio-fertilizer top-dressing cycles",
+      "Manual and mechanical weed control across pathways and beds",
+      "Monthly horticultural inspections and irrigation schedule checks"
+    ],
+    "relatedServiceSlugs": ["garden-maintenance-services", "landscape-design-services", "irrigation-system-setup"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Initial Garden Assessment",
+      "afterLabel": "Maintained Campus Landscape",
+      "beforeSummary": "Placeholder for pre-AMC landscape assessment photo.",
+      "afterSummary": "Placeholder for verified maintained campus photo."
+    },
+    "seo": {
+      "title": "Commercial Landscaping & AMC Case Study Template | UNIGROW",
+      "description": "Discover UNIGROW's commercial landscaping and Annual Maintenance Contract (AMC) scope in Tamil Nadu."
+    }
+  },
+  {
+    "slug": "terrace-container-garden-template",
+    "title": "Rooftop Terrace Vegetable & Ornamental Garden",
+    "category": "Maintenance",
+    "location": "Coimbatore & Dharmapuri Homes",
+    "isTemplatePlaceholder": true,
+    "templateNotice": "Illustrative Portfolio Template — Ready for Verified UNIGROW Project Photography",
+    "heroImage": "/images/blog-terrace-garden.jpg",
+    "galleryImages": [
+      { "src": "/images/blog-terrace-garden.jpg", "caption": "Illustrative rooftop terrace garden with raised planters and shade pergola." },
+      { "src": "/images/product-grow-bags.jpg", "caption": "Illustrative UV-stabilized grow bags with thriving vegetables." }
+    ],
+    "summary": "Demonstrates lightweight rooftop garden development using grow bags, cocopeat blends, organic nutrients, and shade-net protection.",
+    "description": [
+      "Urban homeowners increasingly turn unused concrete rooftops into cool, productive edible and ornamental retreats using lightweight substrates.",
+      "This template showcases how UNIGROW combines its own grow bags, cocopeat, organic manures, and seasonal plant care services for terrace spaces."
+    ],
+    "scopeOfWork": [
+      "Lightweight container and HDPE grow-bag layout planning",
+      "Cocopeat, perlite, and organic manure potting medium preparation",
+      "Drip irrigation routing and seasonal organic fertilization plan",
+      "Optional shade-net protection for tender summer greens"
+    ],
+    "relatedServiceSlugs": ["gardening-services", "garden-maintenance-services", "irrigation-system-setup"],
+    "beforeAfterNotes": {
+      "hasGenuinePhotos": false,
+      "beforeLabel": "Bare Rooftop Slab",
+      "afterLabel": "Thriving Terrace Garden",
+      "beforeSummary": "Placeholder for pre-setup rooftop photograph.",
+      "afterSummary": "Placeholder for verified completed terrace garden photograph."
+    },
+    "seo": {
+      "title": "Terrace Garden Case Study Template | UNIGROW",
+      "description": "Reference portfolio template for rooftop terrace vegetable and ornamental gardens by UNIGROW."
+    }
+  }
+]

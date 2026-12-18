@@ -1,0 +1,31 @@
+{
+  "entityName": "Agile India Exports",
+  "corporateParent": "Aginex Business Ventures Pvt. Ltd.",
+  "officialUrl": "https://www.agileindiaexports.com/",
+  "headline": "Agricultural & Horticultural Exports via Agile India Exports",
+  "introduction": "Our enterprise began in 2013 as Agile India Exports and evolved into Aginex Business Ventures Pvt. Ltd. in 2018. While UNIGROW Garden Shop & Landscapes focuses on domestic landscaping, garden maintenance, and retail horticultural supplies in India, international export operations are managed through our associated agricultural export division, Agile India Exports.",
+  "distinctionNotice": "Clear Brand Distinction: UNIGROW Garden Shop & Landscapes delivers residential and commercial landscaping, garden development, AMC maintenance, and retail garden supplies across Tamil Nadu and India. Bulk international agricultural commodity and organic input exports are handled separately through Agile India Exports under Aginex Business Ventures Pvt. Ltd.",
+  "internationalMarketsNote": "Through Aginex Business Ventures Pvt. Ltd. and Agile India Exports, the group has built international supply experience serving overseas agricultural and horticultural buyers.",
+  "categories": [
+    {
+      "title": "Organic Manures & Soil Conditioners",
+      "description": "Export-oriented organic nutrient inputs and soil amendments processed for international agricultural buyers.",
+      "items": ["Cow Dung Manure", "Vermicompost & Bio-compost", "Neem Cake Powder", "Organic Potting Blends"]
+    },
+    {
+      "title": "Coir & Growing Substrates",
+      "description": "Eco-friendly coconut coir pith and horticultural growing media for nurseries and protected cultivation.",
+      "items": ["Cocopeat Blocks", "Low-EC & High-EC Coir Pith", "Perlite & Vermiculite Blends"]
+    },
+    {
+      "title": "Bio-Fertilizers & Crop Protection",
+      "description": "Microbial soil enhancers and natural plant care formulations for sustainable cultivation.",
+      "items": ["Pseudomonas fluorescens", "Phosphobacteria", "Trichoderma viride", "Neem-Based Natural Inputs"]
+    },
+    {
+      "title": "Landscaping & Agro Products",
+      "description": "Select horticultural plants, landscaping materials, and agricultural commodities supplied for export markets.",
+      "items": ["Live Plants & Herbs", "Landscaping Supplies", "Agricultural Commodities"]
+    }
+  ]
+}

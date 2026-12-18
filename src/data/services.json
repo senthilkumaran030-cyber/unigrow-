@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "gardening-services",
+    "title": "Gardening Services",
+    "shortTitle": "Gardening",
+    "iconName": "Sprout",
+    "heroImage": "/images/service-gardening.jpg",
+    "cardImage": "/images/service-gardening.jpg",
+    "shortDescription": "Create beautiful and healthy gardens with customized gardening solutions, plant selection, garden development and professional care.",
+    "introduction": "UNIGROW offers complete gardening services tailored for homes, apartments, villas, and institutional spaces across Coimbatore, Dharmapuri, and Tamil Nadu. From site preparation and soil enrichment to curated planting and seasonal plant care, we build thriving gardens designed for local climate conditions.",
+    "detailedDescription": [
+      "Whether you are establishing a lush residential garden around a newly built home, setting up an edible kitchen or terrace vegetable garden, or refreshing an older outdoor space with vibrant ornamentals, our horticulture specialists handle every stage carefully.",
+      "We select plants suited to sunlight exposure, soil quality, and water availability—combining ornamental perennials, flowering shrubs, medicinal herbs, and container plants with rich organic growing media from our own garden supply line."
+    ],
+    "coverageAreas": [
+      "Residential gardening",
+      "Ornamental gardening",
+      "Home vegetable gardens",
+      "Container gardening",
+      "Plant selection",
+      "Garden development",
+      "Plant care"
+    ],
+    "benefits": [
+      "Regionally adapted ornamental, flowering, and edible plant varieties",
+      "Soil conditioning using organic manures, cocopeat, and bio-fertilizers",
+      "Balanced layouts for balconies, terraces, backyards, and front yards",
+      "Practical post-planting guidance for sustained plant health"
+    ],
+    "applications": [
+      "Independent homes and residential villas",
+      "Balcony and rooftop terrace vegetable gardens",
+      "Apartment common green zones",
+      "Commercial campuses and hospitality courtyards"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Site & Sunlight Assessment", "description": "Evaluate available garden space, drainage, soil condition, and sun exposure." },
+      { "step": 2, "title": "Plant & Media Selection", "description": "Recommend suitable ornamental, flowering, or vegetable varieties along with organic soil blends." },
+      { "step": 3, "title": "Garden Development", "description": "Prepare beds or containers, enrich soil, and carry out structured planting." },
+      { "step": 4, "title": "Ongoing Care Guidance", "description": "Provide watering schedules, nutrient care tips, or optional maintenance support." }
+    ],
+    "faqs": [
+      {
+        "question": "Can UNIGROW set up a home vegetable garden on a terrace or small yard?",
+        "answer": "Yes. We design and install both raised-bed vegetable gardens and UV-stabilized grow-bag terrace gardens using cocopeat, organic manures, and seasonal vegetable seedlings."
+      },
+      {
+        "question": "How do you select plants for gardens in Coimbatore and Dharmapuri?",
+        "answer": "We recommend hardy native and climate-suited ornamental and flowering plants based on your site's sunlight hours, wind exposure, and watering preferences."
+      },
+      {
+        "question": "Do you supply the plants, pots, and organic fertilizers directly?",
+        "answer": "Yes. As both a garden shop and landscaping service provider, we supply live plants, designer planters, potting mixes, and organic inputs directly from our inventory."
+      }
+    ],
+    "relatedServiceSlugs": ["landscape-design-services", "garden-maintenance-services", "irrigation-system-setup"],
+    "relatedProjectSlugs": ["residential-villa-garden-template", "terrace-container-garden-template"],
+    "seo": {
+      "title": "Gardening Services in Coimbatore & Tamil Nadu | UNIGROW",
+      "description": "Professional residential, ornamental, container, and home vegetable gardening services in Coimbatore and Dharmapuri by UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["Gardening services in Coimbatore", "residential gardening", "home vegetable gardens", "container gardening Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "landscape-design-services",
+    "title": "Landscape Design Services",
+    "shortTitle": "Landscape Design",
+    "iconName": "Trees",
+    "heroImage": "/images/service-landscape-design.jpg",
+    "cardImage": "/images/service-landscape-design.jpg",
+    "shortDescription": "Transform ordinary outdoor spaces into attractive landscapes with thoughtful garden planning, planting arrangements and creative landscape designs.",
+    "introduction": "Our Landscape Design Services transform bare plots, residential courtyards, and commercial grounds into cohesive, livable green environments. We balance natural lawns, architectural planting layouts, stone pathways, and specialty garden zones for lasting visual appeal.",
+    "detailedDescription": [
+      "Effective landscaping integrates visual beauty with practical usability. We plan circulation pathways, shaded seating pockets, lawn expanses, flowering borders, rock gardens, and sculpted topiary accents that complement your building's architecture.",
+      "Every landscape plan considers soil grading, water drainage, plant maturity height, and long-term maintenance feasibility so your outdoor space thrives across seasons."
+    ],
+    "coverageAreas": [
+      "Residential landscape planning",
+      "Flower gardens",
+      "Rock gardens",
+      "Topiary gardens",
+      "Courtyard landscaping",
+      "Lawn planning",
+      "Planting layouts"
+    ],
+    "benefits": [
+      "Cohesive softscape and hardscape planning tailored to your property",
+      "Thoughtful zoning for lawns, courtyards, flower beds, and feature elements",
+      "Climate-conscious plant palettes that retain greenery year-round",
+      "Seamless integration with irrigation and water features"
+    ],
+    "applications": [
+      "Residential villas and farmhouse estates",
+      "Interior open-to-sky courtyards",
+      "Corporate campuses, schools, and resorts",
+      "Gated community parks and entrance avenues"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Consultation & Brief", "description": "Discuss architectural style, family or visitor usage, and aesthetic preferences." },
+      { "step": 2, "title": "Concept & Planting Layout", "description": "Develop spatial zoning for lawns, rock gardens, flower borders, and focal trees." },
+      { "step": 3, "title": "Site Execution", "description": "Complete grading, soil conditioning, turf laying, pathway stonework, and planting." },
+      { "step": 4, "title": "Handover & Stabilization", "description": "Inspect plant establishment and guide initial watering and lawn care." }
+    ],
+    "faqs": [
+      {
+        "question": "What types of specialty gardens can you incorporate into a residential landscape?",
+        "answer": "We design flower gardens, natural boulder rock gardens, structured topiary accents, shaded courtyard gardens, and manicured natural grass lawns."
+      },
+      {
+        "question": "Do you handle both residential and commercial landscape projects?",
+        "answer": "Yes. UNIGROW designs and executes landscaping for private residences, villas, farmhouses, commercial offices, institutions, and hospitality properties across Tamil Nadu."
+      }
+    ],
+    "relatedServiceSlugs": ["design-services", "fountain-installations", "gardening-services"],
+    "relatedProjectSlugs": ["courtyard-sanctuary-template", "commercial-campus-lawn-template"],
+    "seo": {
+      "title": "Landscape Design Services in Coimbatore & Tamil Nadu | UNIGROW",
+      "description": "Custom residential landscape planning, courtyard landscaping, flower & rock gardens, topiary, and lawn planning by UNIGROW.",
+      "keywords": ["Landscape design services", "Landscaping company in Coimbatore", "Landscaping services in Tamil Nadu", "courtyard landscaping"]
+    }
+  },
+  {
+    "slug": "fountain-installations",
+    "title": "Fountain Installations",
+    "shortTitle": "Fountains",
+    "iconName": "Waves",
+    "heroImage": "/images/service-fountain.jpg",
+    "cardImage": "/images/service-fountain.jpg",
+    "shortDescription": "Enhance your garden with elegant fountains, artificial waterfalls, fish ponds and customized water features.",
+    "introduction": "Water brings tranquil sound, natural cooling, and a captivating focal point to indoor foyers and outdoor landscapes. UNIGROW designs and installs custom fountains, cascading waterfalls, and serene lotus or koi ponds built for reliability.",
+    "detailedDescription": [
+      "From compact indoor tabletop and courtyard wall fountains to natural stone outdoor waterfalls and aquatic ponds, we engineer each water feature with proper waterproofing, concealed plumbing, reliable circulation pumps, and biological or mechanical filtration.",
+      "Our team pairs natural stone textures, aquatic plants such as water lilies and lotus, and subtle underwater or accent lighting to create calm focal zones in your landscape."
+    ],
+    "coverageAreas": [
+      "Indoor fountains",
+      "Outdoor fountains",
+      "Artificial waterfalls",
+      "Fish ponds",
+      "Lotus ponds",
+      "Decorative water features"
+    ],
+    "benefits": [
+      "Adds soothing acoustic ambiance and natural micro-cooling",
+      "Engineered waterproofing and accessible pump filtration layout",
+      "Harmonious blending with surrounding rockery and moisture-loving plants",
+      "Custom sizing for entry foyers, courtyards, and expansive lawns"
+    ],
+    "applications": [
+      "Living room foyers and indoor atrium courtyards",
+      "Villa front lawns and backyard relaxation decks",
+      "Commercial lobbies, resorts, and meditation gardens"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Space & Plumbing Review", "description": "Assess structural load, water source, drainage, and electrical access." },
+      { "step": 2, "title": "Feature Design & Sizing", "description": "Select waterfall style, basin dimensions, stone finish, and filtration capacity." },
+      { "step": 3, "title": "Construction & Installation", "description": "Execute waterproofing, stone cladding, pump mounting, and aquatic planting." },
+      { "step": 4, "title": "Testing & Care Guide", "description": "Test flow dynamics and share routine water clarity and pump upkeep tips." }
+    ],
+    "faqs": [
+      {
+        "question": "Can you build a lotus or fish pond in a compact home courtyard?",
+        "answer": "Yes. We customize basin depth, liner or masonry waterproofing, and gentle filtration systems to fit compact courtyards as well as large gardens."
+      },
+      {
+        "question": "Do water features waste large amounts of water?",
+        "answer": "No. Our fountains and waterfalls use closed-loop recirculating pump systems, requiring only periodic top-ups for natural evaporation."
+      }
+    ],
+    "relatedServiceSlugs": ["landscape-design-services", "design-services", "garden-maintenance-services"],
+    "relatedProjectSlugs": ["courtyard-water-feature-template", "residential-villa-garden-template"],
+    "seo": {
+      "title": "Garden Fountain Installations & Water Features | UNIGROW",
+      "description": "Custom indoor and outdoor fountains, artificial waterfalls, fish ponds, and lotus ponds designed and installed by UNIGROW.",
+      "keywords": ["fountain installations Coimbatore", "garden waterfall setup", "fish pond landscaping Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "irrigation-system-setup",
+    "title": "Irrigation System Setup",
+    "shortTitle": "Irrigation",
+    "iconName": "Droplets",
+    "heroImage": "/images/service-irrigation.jpg",
+    "cardImage": "/images/service-irrigation.jpg",
+    "shortDescription": "Support healthy plant growth with efficient drip irrigation, sprinkler systems and customized garden watering solutions.",
+    "introduction": "Consistent, measured watering is essential for healthy lawns and thriving plants—especially in warm Tamil Nadu summers. UNIGROW designs and installs water-efficient drip and sprinkler irrigation systems tailored to every garden zone.",
+    "detailedDescription": [
+      "Manual hose watering often leads to uneven moisture, water runoff, and wasted water. Our irrigation systems separate turf areas, shrub beds, container plants, and vertical or terrace gardens into dedicated hydro-zones.",
+      "We install root-zone drip lines for hedges, trees, and vegetable beds alongside pop-up or micro-sprinklers for lawns, with optional programmable timers for automated watering schedules."
+    ],
+    "coverageAreas": [
+      "Drip irrigation",
+      "Sprinkler irrigation",
+      "Automated watering solutions",
+      "Root-zone watering",
+      "Water-efficient garden irrigation"
+    ],
+    "benefits": [
+      "Delivers moisture directly to root zones while minimizing evaporation",
+      "Supports uniform lawn coverage and healthier flowering beds",
+      "Optional timer automation saves daily manual labor",
+      "Reduces water wastage and prevents over-watering stress"
+    ],
+    "applications": [
+      "Residential lawns and villa gardens",
+      "Terrace grow-bag and container gardens",
+      "Institutional campuses, parks, and commercial landscapes",
+      "Orchards and farmstead boundary plantations"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Water Pressure & Zone Audit", "description": "Measure water supply flow rate, pressure, and plant watering needs." },
+      { "step": 2, "title": "Hydraulic Layout Plan", "description": "Map drip emitters, micro-sprayers, pop-up sprinklers, and filtration points." },
+      { "step": 3, "title": "Clean Trenching & Installation", "description": "Install concealed piping, emitters, valves, and optional timer controllers." },
+      { "step": 4, "title": "Calibration & Walkthrough", "description": "Test zone coverage and configure seasonal watering intervals." }
+    ],
+    "faqs": [
+      {
+        "question": "Can automated drip irrigation be added to an already established garden or terrace?",
+        "answer": "Yes. Micro-drip tubing and emitters can be neatly routed around existing planters, grow bags, and garden beds with minimal disturbance."
+      },
+      {
+        "question": "Which is better for a lawn: drip or sprinklers?",
+        "answer": "Pop-up sprinklers are ideal for uniform coverage across open lawns, whereas drip irrigation excels for shrubs, trees, hedges, and container beds."
+      }
+    ],
+    "relatedServiceSlugs": ["garden-maintenance-services", "gardening-services", "landscape-design-services"],
+    "relatedProjectSlugs": ["automated-drip-sprinkler-template", "commercial-campus-lawn-template"],
+    "seo": {
+      "title": "Garden Irrigation System Installation in Coimbatore | UNIGROW",
+      "description": "Drip irrigation, lawn sprinklers, automated watering controllers, and root-zone irrigation setup by UNIGROW Garden Shop & Landscapes.",
+      "keywords": ["Irrigation system installation", "drip irrigation Coimbatore", "lawn sprinkler setup Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "garden-maintenance-services",
+    "title": "Garden Maintenance Services (AMC)",
+    "shortTitle": "Maintenance (AMC)",
+    "iconName": "Scissors",
+    "heroImage": "/images/service-maintenance.jpg",
+    "cardImage": "/images/service-maintenance.jpg",
+    "shortDescription": "Keep your outdoor spaces healthy and attractive through regular garden maintenance, lawn care, pruning, fertilization and plant management.",
+    "introduction": "A newly planted landscape requires consistent care to mature gracefully. UNIGROW provides structured Garden Maintenance Services and Annual Maintenance Contracts (AMC) to keep residential, commercial, and institutional gardens vibrant year-round.",
+    "detailedDescription": [
+      "Our trained horticultural maintenance team follows disciplined schedules covering mowing, edge trimming, selective pruning, weed removal, organic soil top-dressing, and pest or nutrient monitoring.",
+      "With an Annual Maintenance Contract (AMC), property owners enjoy predictable upkeep, proactive seasonal fertilization using organic manures and bio-fertilizers, and regular garden health inspections."
+    ],
+    "coverageAreas": [
+      "Lawn care",
+      "Fertilization",
+      "Pruning",
+      "Weed management",
+      "Plant-bed maintenance",
+      "Watering schedules",
+      "Regular garden inspections",
+      "Annual maintenance contracts"
+    ],
+    "benefits": [
+      "Consistent lawn mowing, edging, and hedge shaping",
+      "Organic fertilization and bio-fertilizer nutrition schedules",
+      "Early detection of pest, fungal, or drainage issues",
+      "Reliable scheduled visits tailored to residential or corporate properties"
+    ],
+    "applications": [
+      "Private homes and gated villa communities",
+      "Office campuses, factories, and educational institutions",
+      "Hotels, clinics, and commercial showrooms"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Garden Audit", "description": "Inspect existing lawn condition, plant species, irrigation setup, and maintenance gaps." },
+      { "step": 2, "title": "AMC Scope Definition", "description": "Agree on visit frequency, seasonal tasks, and organic input requirements." },
+      { "step": 3, "title": "Scheduled Execution", "description": "Carry out mowing, pruning, weeding, bed mulching, and nutrient application." },
+      { "step": 4, "title": "Periodic Review", "description": "Evaluate seasonal plant vitality and recommend replacements or upgrades when needed." }
+    ],
+    "faqs": [
+      {
+        "question": "What does an Annual Maintenance Contract (AMC) typically include?",
+        "answer": "AMC scopes cover scheduled lawn mowing, hedge pruning, weed management, plant-bed cultivation, organic fertilization, watering adjustments, and routine garden health checks."
+      },
+      {
+        "question": "Do you use organic fertilizers during maintenance?",
+        "answer": "Yes. We prioritize organic manures, neem cake, compost, and beneficial microbial bio-fertilizers to build long-term soil fertility."
+      }
+    ],
+    "relatedServiceSlugs": ["gardening-services", "irrigation-system-setup", "landscape-design-services"],
+    "relatedProjectSlugs": ["commercial-campus-lawn-template", "residential-villa-garden-template"],
+    "seo": {
+      "title": "Garden Maintenance Services (AMC) in Coimbatore | UNIGROW",
+      "description": "Reliable lawn care, pruning, weed control, organic fertilization, and Annual Maintenance Contracts (AMC) for homes and businesses.",
+      "keywords": ["Garden maintenance services", "garden AMC Coimbatore", "lawn maintenance Tamil Nadu"]
+    }
+  },
+  {
+    "slug": "design-services",
+    "title": "Design Services",
+    "shortTitle": "2D & 3D Design",
+    "iconName": "Compass",
+    "heroImage": "/images/service-design-visualization.jpg",
+    "cardImage": "/images/service-design-visualization.jpg",
+    "shortDescription": "Visualize your dream garden with professional 2D landscape plans, 3D garden designs and landscape animation concepts.",
+    "introduction": "Before ground is broken, clear visual planning removes guesswork. UNIGROW's Design Services provide detailed 2D landscape blueprints, realistic 3D garden models, and virtual walkthrough concepts so you can refine every detail with confidence.",
+    "detailedDescription": [
+      "Whether you are collaborating with an architect on a new home build or renovating an outdoor courtyard, our 2D technical plans define accurate measurements, paving zones, plant spacing, and feature placement.",
+      "Our 3D garden visualizations and landscape animation concepts bring spatial proportions, lighting moods, pergola structures, and foliage layers to life—helping homeowners and developers approve layouts clearly before execution."
+    ],
+    "coverageAreas": [
+      "2D landscape planning",
+      "3D garden visualization",
+      "3D landscape models",
+      "Landscape animation videos",
+      "Virtual garden walkthroughs"
+    ],
+    "benefits": [
+      "See exact garden proportions, pathways, and plant groupings beforehand",
+      "Reduce costly on-site revisions during civil and planting work",
+      "Explore lighting, seating, and water-feature placement visually",
+      "Ready-to-execute planting and layout clarity for contractors and teams"
+    ],
+    "applications": [
+      "New residential construction and villa developments",
+      "Commercial campus master planning",
+      "Terrace and courtyard renovations requiring stakeholder approval"
+    ],
+    "workProcess": [
+      { "step": 1, "title": "Measurements & Site Photos", "description": "Collect architectural CAD plans or site dimensions and reference photographs." },
+      { "step": 2, "title": "2D Master Layout", "description": "Draft accurate spatial zoning for softscape, hardscape, and utilities." },
+      { "step": 3, "title": "3D Modeling & Walkthrough", "description": "Build 3D landscape renders and animation previews for client review." },
+      { "step": 4, "title": "Refinement & Execution Handoff", "description": "Incorporate feedback and finalize execution-ready plans." }
+    ],
+    "faqs": [
+      {
+        "question": "Can I request only 2D/3D landscape design without immediate execution?",
+        "answer": "Yes. Our Design Services can be booked standalone for architectural planning or bundled seamlessly with UNIGROW's landscape execution."
+      },
+      {
+        "question": "What details do you need to begin a 3D garden visualization?",
+        "answer": "Site dimensions or an architectural floor/plot plan, a few current photographs of the site, and your preferences for seating, lawn, plants, or water features."
+      }
+    ],
+    "relatedServiceSlugs": ["landscape-design-services", "fountain-installations", "gardening-services"],
+    "relatedProjectSlugs": ["courtyard-sanctuary-template", "residential-villa-garden-template"],
+    "seo": {
+      "title": "2D & 3D Landscape Design Services | UNIGROW Landscapes",
+      "description": "Professional 2D landscape planning, 3D garden visualization, landscape models, and virtual walkthroughs by UNIGROW.",
+      "keywords": ["3D garden design", "2D landscape plan Coimbatore", "landscape visualization Tamil Nadu"]
+    }
+  }
+]

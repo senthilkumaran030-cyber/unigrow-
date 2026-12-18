@@ -1,0 +1,82 @@
+{
+  "brandName": "UNIGROW Garden Shop & Landscapes",
+  "shortName": "UNIGROW",
+  "tagline": "MAKE YOUR PLANTS HAPPY AND HEALTHY",
+  "establishedYear": 2013,
+  "founder": {
+    "name": "Dr. P. Vimalanathan",
+    "role": "Founder & Director",
+    "bio": "Dr. P. Vimalanathan founded the enterprise in 2013, guiding its growth from agricultural exports into a trusted provider of organic horticultural supplies, garden retail solutions, and professional landscaping across Tamil Nadu."
+  },
+  "corporateGroup": {
+    "parentEntity": "Aginex Business Ventures Pvt. Ltd.",
+    "evolutionYear": 2018,
+    "exportArmName": "Agile India Exports",
+    "exportArmUrl": "https://www.agileindiaexports.com/",
+    "relationshipSummary": "The business began in 2013 as Agile India Exports, focusing on organic agricultural inputs and horticultural supplies. In 2018, operations evolved under Aginex Business Ventures Pvt. Ltd., expanding domestic landscaping, retail garden centers, and international supply capabilities—with UNIGROW Garden Shop & Landscapes serving as the dedicated retail and landscaping brand."
+  },
+  "contact": {
+    "email": "info@unigrowlandscapes.com",
+    "phones": ["+91 7904883484", "+91 6380887349"],
+    "whatsappNumber": "917904883484",
+    "locations": [
+      {
+        "id": "coimbatore",
+        "city": "Coimbatore",
+        "label": "Coimbatore Garden Shop & Landscaping Hub",
+        "address": "No.1, EB Colony Extension, Edayarpalayam Main Road, Vadavalli, Coimbatore - 641041, Tamil Nadu, India.",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "mapQuery": "Vadavalli Coimbatore 641041 Tamil Nadu India"
+      },
+      {
+        "id": "dharmapuri",
+        "city": "Dharmapuri",
+        "label": "Dharmapuri Office & Supply Center",
+        "address": "1/263 A, Devarasampatty, A. Jetty Halli Post, Dharmapuri - 636807, Tamil Nadu, India.",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "mapQuery": "A Jetty Halli Dharmapuri 636807 Tamil Nadu India"
+      }
+    ]
+  },
+  "announcementBar": {
+    "text": "Grow Greener with UNIGROW | Complete Landscaping & Gardening Solutions",
+    "ctaLabel": "Request a Quote",
+    "ctaHref": "/contact#quote-form"
+  },
+  "socialChannels": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/unigrow_landscapes?dmpr=NGdhenZhcGhzNnBl",
+      "status": "verified"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/@unigrowgardenshoplandscape9744?si=WCi-ZBsR85Cnccj5",
+      "status": "verified"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/unigrowgardenshop",
+      "status": "verified"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/UnigrowS",
+      "status": "verified"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/unigrow-garden-shop/",
+      "status": "verified"
+    }
+  ],
+  "footerDescription": "UNIGROW Garden Shop & Landscapes provides professional landscaping, gardening, garden maintenance and horticultural product solutions. We are committed to creating beautiful green spaces and supporting healthier plant growth.",
+  "serviceAreas": [
+    "Coimbatore & Vadavalli",
+    "Dharmapuri & Surrounding Districts",
+    "Tamil Nadu Residential & Villa Projects",
+    "Commercial & Institutional Campuses"
+  ]
+}
